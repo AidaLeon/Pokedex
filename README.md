@@ -188,7 +188,7 @@ src/
 
 ## 📄 Licencia
 
-Este proyecto es de código abierto y está disponible bajo la licencia MIT.
+Este proyecto es de código abierto.
 
 ---
 
@@ -199,8 +199,6 @@ Este proyecto es de código abierto y está disponible bajo la licencia MIT.
 - GitHub: [@AidaLeonVila](https://github.com/AidaLeonVila)
 
 ---
+## 🎥 Video
 
-## 🙏 Agradecimientos
-
-- [PokeAPI](https://pokeapi.co/) por proporcionar la API gratuita
-- The Pokémon Company por los recursos visuales
+**[Ver vídeo de demostración](https://everisgroup-my.sharepoint.com/:v:/g/personal/aleonvil_emeal_nttdata_com/IQCrszNtxLuZTr6p96TgTp7BAar4kDx8hzsrwaM7AmBmLv0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=q6Rq0V)**
