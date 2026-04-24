@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: "Press Start 2P", cursive;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #1a202c;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #4a5568;
+    border-radius: 5px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #718096;
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 5px currentColor, 0 0 10px currentColor, 0 0 15px currentColor;
+  }
+  50% {
+    box-shadow: 0 0 10px currentColor, 0 0 20px currentColor, 0 0 30px currentColor;
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes scaleUp {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.05);
+  }
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite;
+}
+
+.animate-bounce-in {
+  animation: bounceIn 0.4s ease-out;
+}
+
+.animate-scale-up {
+  animation: scaleUp 0.3s ease-out;
+}
+
+/* Animaciones de cartas Pokémon para el loading - Efecto de barajeo secuencial */
+@keyframes shuffleCard1 {
+  0% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    z-index: 3;
+  }
+  20% {
+    transform: translate(120px, 15px) rotate(18deg) scale(1.05);
+    z-index: 4;
+  }
+  33% {
+    transform: translate(150px, 0) rotate(22deg) scale(1);
+    z-index: 1;
+  }
+  40% {
+    transform: translate(0, 0) rotate(0deg) scale(0.98);
+    z-index: 1;
+  }
+  100% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    z-index: 3;
+  }
+}
+
+@keyframes shuffleCard2 {
+  0% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    z-index: 2;
+  }
+  33% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    z-index: 2;
+  }
+  53% {
+    transform: translate(120px, 15px) rotate(18deg) scale(1.05);
+    z-index: 4;
+  }
+  66% {
+    transform: translate(150px, 0) rotate(22deg) scale(1);
+    z-index: 1;
+  }
+  73% {
+    transform: translate(0, 0) rotate(0deg) scale(0.98);
+    z-index: 1;
+  }
+  100% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    z-index: 2;
+  }
+}
+
+@keyframes shuffleCard3 {
+  0% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    z-index: 1;
+  }
+  66% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    z-index: 1;
+  }
+  86% {
+    transform: translate(120px, 15px) rotate(18deg) scale(1.05);
+    z-index: 4;
+  }
+  93% {
+    transform: translate(150px, 0) rotate(22deg) scale(1);
+    z-index: 1;
+  }
+  97% {
+    transform: translate(0, 0) rotate(0deg) scale(0.98);
+    z-index: 1;
+  }
+  100% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    z-index: 1;
+  }
+}
+
+.pokemon-card {
+  transition: box-shadow 0.3s ease;
+}
+
+.card-1 {
+  animation: shuffleCard1 4s ease-in-out infinite;
+  animation-delay: 0s;
+}
+
+.card-2 {
+  animation: shuffleCard2 4s ease-in-out infinite;
+  animation-delay: 0s;
+}
+
+.card-3 {
+  animation: shuffleCard3 4s ease-in-out infinite;
+  animation-delay: 0s;
+}
+
+/* Efecto neón estático para el modal */
+.neon-border {
+  box-shadow: 0 0 10px var(--neon-color, #9ca3af),
+              0 0 20px var(--neon-color, #9ca3af),
+              0 0 30px var(--neon-color, #9ca3af);
+}
+
+/* Clases para cada tipo de Pokémon con sus colores neón */
+.neon-normal { --neon-color: #9ca3af; }
+.neon-fire { --neon-color: #ef4444; }
+.neon-water { --neon-color: #3b82f6; }
+.neon-electric { --neon-color: #facc15; }
+.neon-grass { --neon-color: #22c55e; }
+.neon-ice { --neon-color: #67e8f9; }
+.neon-fighting { --neon-color: #b91c1c; }
+.neon-poison { --neon-color: #a855f7; }
+.neon-ground { --neon-color: #ca8a04; }
+.neon-flying { --neon-color: #818cf8; }
+.neon-psychic { --neon-color: #ec4899; }
+.neon-bug { --neon-color: #84cc16; }
+.neon-rock { --neon-color: #a16207; }
+.neon-ghost { --neon-color: #7e22ce; }
+.neon-dragon { --neon-color: #4f46e5; }
+.neon-dark { --neon-color: #1f2937; }
+.neon-steel { --neon-color: #6b7280; }
+.neon-fairy { --neon-color: #f472b6; }
